@@ -87,6 +87,17 @@ Open the options page, look at the box on the template, and compare:
 - **Blurry template at 2x:** the template is upscaled, only the screenshot gains detail.
   Use a larger template image if you export at 2x.
 
+<img width="880" height="1281" alt="image" src="https://github.com/user-attachments/assets/8f89525f-acee-411b-8fd4-1bfe4991bc86" />
+
+
+<img width="510" height="349" alt="image" src="https://github.com/user-attachments/assets/d6a0925e-405d-4b10-a809-833922880588" />
+
+
+<img width="895" height="911" alt="image" src="https://github.com/user-attachments/assets/b1348cfa-1a8c-40de-8ff4-9c51879136ca" />
+
+
+
+
 ## Files
 
 ```
