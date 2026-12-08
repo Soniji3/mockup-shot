@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Mockup preview</title>
+  <link rel="stylesheet" href="preview.css">
+</head>
+<body>
+  <header>
+    <div class="group">
+      <label>Fit
+        <select id="fitMode">
+          <option value="contain">Contain</option>
+          <option value="fill">Fill</option>
+        </select>
+      </label>
+      <label>Scale
+        <select id="scale">
+          <option value="1">1x</option>
+          <option value="2">2x</option>
+        </select>
+      </label>
+      <label>Format
+        <select id="format">
+          <option value="png">PNG</option>
+          <option value="jpg">JPG</option>
+        </select>
+      </label>
+      <a href="../options/options.html" target="_blank" id="moreSettings">More settings</a>
+    </div>
+    <div class="group">
+      <span id="meta"></span>
+      <button id="recapture">Re-capture</button>
+      <button id="copy">Copy to clipboard</button>
+      <button id="download" class="primary">Download PNG</button>
+    </div>
+  </header>
+
+  <main>
+    <canvas id="canvas" hidden></canvas>
+    <div id="empty" hidden>
+      <p>No capture yet.</p>
+      <p class="sub">Click the extension icon (or press Alt+Shift+S) on any page to take one.</p>
+    </div>
+  </main>
+
+  <p id="toast" role="status" aria-live="polite"></p>
+  <script type="module" src="preview.js"></script>
+</body>
+</html>

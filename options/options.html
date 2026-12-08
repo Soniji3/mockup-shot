@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Mockup Shot settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Mockup Shot settings</h1>
+      <span id="saved" role="status" aria-live="polite"></span>
+    </header>
+
+    <section>
+      <h2>Output</h2>
+      <div class="rows">
+        <label>Fit mode
+          <select id="fitMode">
+            <option value="contain">Contain: show the whole screenshot</option>
+            <option value="fill">Fill: cover the area, crop the overflow</option>
+          </select>
+        </label>
+        <label id="rowAlign">Align in Fill mode
+          <select id="fillAlign">
+            <option value="center">Center</option>
+            <option value="top">Top (good for full-page captures)</option>
+          </select>
+        </label>
+        <label>Padding inside content area
+          <span class="unit"><input id="padding" type="number" min="0" max="400" step="1"> px</span>
+        </label>
+        <label>Scale
+          <select id="scale">
+            <option value="1">1x (template's native size)</option>
+            <option value="2">2x (double size)</option>
+          </select>
+        </label>
+        <label>Format
+          <select id="format">
+            <option value="png">PNG</option>
+            <option value="jpg">JPG</option>
+          </select>
+        </label>
+        <label id="rowQuality">JPG quality
+          <select id="jpgQuality">
+            <option value="0.8">Medium</option>
+            <option value="0.92">High</option>
+            <option value="1">Maximum</option>
+          </select>
+        </label>
+        <label>Title bar text
+          <select id="titleSource">
+            <option value="none">None</option>
+            <option value="title">Page title</option>
+            <option value="url">Page URL</option>
+            <option value="host">Domain only</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section>
+      <h2>Template</h2>
+      <p class="note" id="tplInfo"></p>
+      <div class="actions">
+        <label class="btn">Upload your own template…
+          <input id="upload" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+        </label>
+        <button id="useBundled" type="button">Use bundled template</button>
+        <button id="resetLayout" type="button">Reset area to defaults</button>
+      </div>
+      <p class="error" id="tplError" role="alert"></p>
+
+      <p class="note">Drag on the image to draw the content area. Drag the box to move it, or its corners to resize.</p>
+      <div class="stage" id="stage">
+        <canvas id="tplCanvas"></canvas>
+        <div class="box" id="box">
+          <i data-h="nw"></i><i data-h="ne"></i><i data-h="sw"></i><i data-h="se"></i>
+        </div>
+      </div>
+
+      <div class="rows coords">
+        <label>Left <span class="unit"><input id="a-left" type="number" step="0.1" min="0" max="100"> %</span></label>
+        <label>Top <span class="unit"><input id="a-top" type="number" step="0.1" min="0" max="100"> %</span></label>
+        <label>Right <span class="unit"><input id="a-right" type="number" step="0.1" min="0" max="100"> %</span></label>
+        <label>Bottom <span class="unit"><input id="a-bottom" type="number" step="0.1" min="0" max="100"> %</span></label>
+        <label>Bottom corner radius <span class="unit"><input id="radius" type="number" step="0.1" min="0" max="10"> %</span></label>
+        <label>Title text height <span class="unit"><input id="titleY" type="number" step="0.1" min="0" max="100"> %</span></label>
+      </div>
+      <p class="note" id="px"></p>
+    </section>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>
